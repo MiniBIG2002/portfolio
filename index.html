@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Артур | Разработка Telegram-ботов, сайтов и парсеров</title>
+ <script src="https://cdn.tailwindcss.com"></script>
+<link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-indigo-500 selection:text-white">
+
+  <!-- Навигация -->
+  <header class="sticky top-0 z-50 bg-slate-950/85 backdrop-blur border-b border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#" class="text-xl font-extrabold tracking-tight text-white">
+        Артур<span class="text-indigo-500">.dev</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+        <a href="#about" class="hover:text-white transition">Подход</a>
+        <a href="#services" class="hover:text-white transition">Услуги</a>
+        <a href="#projects" class="hover:text-white transition">Проекты</a>
+        <a href="#contact" class="hover:text-white transition">Связаться</a>
+      </nav>
+      <a href="#contact" class="bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold px-4 py-2 rounded-lg transition">
+        Обсудить проект
+      </a>
+    </div>
+  </header>
+
+  <!-- Первый экран -->
+  <section class="relative overflow-hidden py-20 sm:py-28 border-b border-slate-800/60">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/30 text-indigo-400 text-xs font-semibold mb-6">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Свободен для новых задач • Запуск от 1 дня
+        </div>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight mb-6">
+          Создаю Telegram-боты, сайты и парсеры для бизнеса
+        </h1>
+        <p class="text-lg sm:text-xl text-slate-400 leading-relaxed mb-8">
+          Помогаю предпринимателям и специалистам автоматизировать запись клиентов, сбор заявок и аналитику без переплаты студиям. Показываю рабочий прототип ещё до финальной оплаты.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="#projects" class="bg-indigo-600 hover:bg-indigo-500 text-white font-semibold px-6 py-3.5 rounded-xl transition shadow-lg shadow-indigo-600/20">
+            Посмотреть живые проекты
+          </a>
+          <a href="#contact" class="bg-slate-900 hover:bg-slate-800 text-white font-semibold px-6 py-3.5 rounded-xl border border-slate-700 transition">
+            Написать в Telegram
+          </a>
+        </div>
+      </div>
+
+      <!-- Показатели -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-16 pt-10 border-t border-slate-800/80">
+        <div class="bg-slate-900/50 p-5 rounded-2xl border border-slate-800/80">
+          <div class="text-2xl sm:text-3xl font-extrabold text-white">1–3 дня</div>
+          <div class="text-sm text-slate-400 mt-1">Средний срок запуска</div>
+        </div>
+        <div class="bg-slate-900/50 p-5 rounded-2xl border border-slate-800/80">
+          <div class="text-2xl sm:text-3xl font-extrabold text-indigo-400">24/7</div>
+          <div class="text-sm text-slate-400 mt-1">Работа в облаке без сбоев</div>
+        </div>
+        <div class="bg-slate-900/50 p-5 rounded-2xl border border-slate-800/80">
+          <div class="text-2xl sm:text-3xl font-extrabold text-white">0 ₽/мес</div>
+          <div class="text-sm text-slate-400 mt-1">Настройка бесплатного хостинга</div>
+        </div>
+        <div class="bg-slate-900/50 p-5 rounded-2xl border border-slate-800/80">
+          <div class="text-2xl sm:text-3xl font-extrabold text-emerald-400">100%</div>
+          <div class="text-sm text-slate-400 mt-1">Передача кода и инструкций</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Подход и стек -->
+  <section id="about" class="py-20 border-b border-slate-800/60">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-2xl mb-12">
+        <h2 class="text-3xl font-bold text-white mb-4">Почему со мной удобно работать</h2>
+        <p class="text-slate-400">Работаю напрямую, объясняю технические детали простым языком и доводжу проект до реального запуска.</p>
+      </div>
+      <div class="grid md:grid-cols-4 gap-6">
+        <div class="bg-slate-900/60 p-6 rounded-2xl border border-slate-800">
+          <div class="text-indigo-400 font-bold text-lg mb-2">⚡ Быстрый старт</div>
+          <p class="text-sm text-slate-400">Простой бот или лендинг готов уже через 24 часа, более сложный сервис — за 2–3 дня.</p>
+        </div>
+        <div class="bg-slate-900/60 p-6 rounded-2xl border border-slate-800">
+          <div class="text-indigo-400 font-bold text-lg mb-2">💬 Прозрачно</div>
+          <p class="text-sm text-slate-400">Показываю работающую демо-версию на тестовом сервере до окончательного расчёта.</p>
+        </div>
+        <div class="bg-slate-900/60 p-6 rounded-2xl border border-slate-800">
+          <div class="text-indigo-400 font-bold text-lg mb-2">🛠 Под ключ</div>
+          <p class="text-sm text-slate-400">Сам разверну проект в облаке, подключу базу данных и научу пользоваться админкой.</p>
+        </div>
+        <div class="bg-slate-900/60 p-6 rounded-2xl border border-slate-800">
+          <div class="text-indigo-400 font-bold text-lg mb-2">🔒 Честная цена</div>
+          <p class="text-sm text-slate-400">Фиксирую стоимость до старта работ — никаких скрытых доплат в процессе.</p>
+        </div>
+      </div>
+      <div class="mt-8 flex flex-wrap items-center gap-3 text-xs font-medium text-slate-300">
+        <span class="text-slate-500 uppercase tracking-wider mr-2">Стек:</span>
+        <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800">Python 3</span>
+        <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800">aiogram 3</span>
+        <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800">PostgreSQL / SQLite</span>
+        <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800">HTML5 / Tailwind CSS / JS</span>
+        <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800">BeautifulSoup / Pandas / Excel</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Услуги -->
+  <section id="services" class="py-20 border-b border-slate-800/60">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-2xl mb-12">
+        <h2 class="text-3xl font-bold text-white mb-4">Услуги и стоимость</h2>
+        <p class="text-slate-400">Адекватные цены без студийных наценок. Точную стоимость назову за 5 минут после описания задачи.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-slate-900/70 p-7 rounded-2xl border border-slate-800 flex flex-col justify-between">
+          <div>
+            <div class="text-sm font-semibold text-indigo-400 mb-2">Автоматизация</div>
+            <h3 class="text-xl font-bold text-white mb-2">Telegram-боты под ключ</h3>
+            <div class="text-2xl font-extrabold text-white mb-5">от 1 500 ₽ <span class="text-sm font-normal text-slate-400">/ проект</span></div>
+            <ul class="space-y-2.5 text-sm text-slate-300 mb-8">
+              <li>• Боты для онлайн-записи клиентов</li>
+              <li>• Приём заявок с мгновенным пушем</li>
+              <li>• Админ-панель и рассылки по базе</li>
+              <li>• Интеграция с базами данных и таблицами</li>
+              <li>• Размещение 24/7 в облаке</li>
+            </ul>
+          </div>
+          <a href="#contact" class="block text-center bg-indigo-600 hover:bg-indigo-500 text-white font-semibold py-3 rounded-xl transition">Заказать бота</a>
+        </div>
+
+        <div class="bg-slate-900/70 p-7 rounded-2xl border border-indigo-500/40 flex flex-col justify-between">
+          <div>
+            <div class="text-sm font-semibold text-emerald-400 mb-2">Привлечение клиентов</div>
+            <h3 class="text-xl font-bold text-white mb-2">Сайты-визитки и лендинги</h3>
+            <div class="text-2xl font-extrabold text-white mb-5">от 2 000 ₽ <span class="text-sm font-normal text-slate-400">/ проект</span></div>
+            <ul class="space-y-2.5 text-sm text-slate-300 mb-8">
+              <li>• Современный адаптивный дизайн под телефон</li>
+              <li>• Калькулятор расчёта стоимости услуг</li>
+              <li>• Форма заявки с отправкой прямо в Telegram</li>
+              <li>• Быстрая загрузка без лишнего кода</li>
+              <li>• Бесплатный хостинг на GitHub / Vercel</li>
+            </ul>
+          </div>
+          <a href="#contact" class="block text-center bg-indigo-600 hover:bg-indigo-500 text-white font-semibold py-3 rounded-xl transition">Заказать сайт</a>
+        </div>
+
+        <div class="bg-slate-900/70 p-7 rounded-2xl border border-slate-800 flex flex-col justify-between">
+          <div>
+            <div class="text-sm font-semibold text-amber-400 mb-2">Работа с данными</div>
+            <h3 class="text-xl font-bold text-white mb-2">Парсинг в Excel и таблицы</h3>
+            <div class="text-2xl font-extrabold text-white mb-5">от 1 000 ₽ <span class="text-sm font-normal text-slate-400">/ задача</span></div>
+            <ul class="space-y-2.5 text-sm text-slate-300 mb-8">
+              <li>• Сбор каталогов товаров, цен и описаний</li>
+              <li>• Сбор открытых контактов и баз</li>
+              <li>• Очистка от дублей и форматирование</li>
+              <li>• Выгрузка в Excel (.xlsx), CSV или Google Sheets</li>
+              <li>• Передача готового скрипта при необходимости</li>
+            </ul>
+          </div>
+          <a href="#contact" class="block text-center bg-indigo-600 hover:bg-indigo-500 text-white font-semibold py-3 rounded-xl transition">Обсудить парсинг</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Живые проекты -->
+  <section id="projects" class="py-20 border-b border-slate-800/60">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-2xl mb-12">
+        <h2 class="text-3xl font-bold text-white mb-4">Мои работающие проекты</h2>
+        <p class="text-slate-400">Можно открыть и протестировать прямо сейчас в Telegram или браузере.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-slate-900/70 p-7 rounded-2xl border border-slate-800 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-md bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">Telegram-бот</span>
+              <span class="text-xs text-emerald-400 font-medium">● Работает 24/7</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">Бот онлайн-записи для салона / мастера</h3>
+            <p class="text-sm text-slate-400 leading-relaxed mb-5">
+              Полноценный бот для записи клиентов с выбором услуги, даты и времени, уведомлениями администратору и встроенной админ-панелью для управления прайсом и расписанием.
+            </p>
+          </div>
+          <div>
+            <div class="flex flex-wrap gap-2 text-xs text-slate-400 mb-5">
+              <span class="px-2.5 py-1 rounded bg-slate-800">Python</span>
+              <span class="px-2.5 py-1 rounded bg-slate-800">aiogram 3</span>
+              <span class="px-2.5 py-1 rounded bg-slate-800">SQLite</span>
+              <span class="px-2.5 py-1 rounded bg-slate-800">Админ-панель</span>
+            </div>
+            <a href="https://t.me" target="_blank" class="inline-flex items-center gap-2 text-sm font-semibold text-indigo-400 hover:text-indigo-300 transition">
+              Открыть @salon_zapis_helper_bot в Telegram →
+            </a>
+          </div>
+        </div>
+
+        <div class="bg-slate-900/70 p-7 rounded-2xl border border-slate-800 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-md bg-amber-500/10 text-amber-400 border border-amber-500/20">Городской сервис</span>
+              <span class="text-xs text-emerald-400 font-medium">● Работает 24/7</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">«Попутка-минутка 13» — поиск попутчиков</h3>
+            <p class="text-sm text-slate-400 leading-relaxed mb-5">
+              Сервис для водителей и пассажиров: публикация рейса за 15 секунд, умные пуш-уведомления подписчикам маршрута, облачная база PostgreSQL и автоудаление прошедших поездок.
+            </p>
+          </div>
+          <div>
+            <div class="flex flex-wrap gap-2 text-xs text-slate-400 mb-5">
+              <span class="px-2.5 py-1 rounded bg-slate-800">Python</span>
+              <span class="px-2.5 py-1 rounded bg-slate-800">PostgreSQL (Neon)</span>
+              <span class="px-2.5 py-1 rounded bg-slate-800">Push-рассылка</span>
+            </div>
+            <a href="https://t.me" target="_blank" class="inline-flex items-center gap-2 text-sm font-semibold text-amber-400 hover:text-amber-300 transition">
+              Открыть @poputchiki13_bot в Telegram →
+            </a>
+          </div>
+        </div>
+
+        <div class="bg-slate-900/70 p-7 rounded-2xl border border-slate-800 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-md bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">Лендинг под ключ</span>
+              <span class="text-xs text-slate-400">Адаптивная вёрстка</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">Продающий сайт для барбершопа / студии</h3>
+            <p class="text-sm text-slate-400 leading-relaxed mb-5">
+              Одностраничный сайт с интерактивным калькулятором стоимости услуг и формой быстрой записи, которая мгновенно отправляет заявку владельцу в Telegram.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 text-xs text-slate-400">
+            <span class="px-2.5 py-1 rounded bg-slate-800">HTML5</span>
+            <span class="px-2.5 py-1 rounded bg-slate-800">Tailwind CSS</span>
+            <span class="px-2.5 py-1 rounded bg-slate-800">Telegram API</span>
+          </div>
+        </div>
+
+        <div class="bg-slate-900/70 p-7 rounded-2xl border border-slate-800 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-md bg-purple-500/10 text-purple-400 border border-purple-500/20">Парсинг данных</span>
+              <span class="text-xs text-slate-400">Excel / CSV</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">Сбор и структурирование каталогов в Excel</h3>
+            <p class="text-sm text-slate-400 leading-relaxed mb-5">
+              Автоматический парсер карточек товаров, цен, характеристик и ссылок с последующей очисткой от дублей и формированием готовой таблицы для загрузки на сайт или маркетплейс.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 text-xs text-slate-400">
+            <span class="px-2.5 py-1 rounded bg-slate-800">Python</span>
+            <span class="px-2.5 py-1 rounded bg-slate-800">BeautifulSoup</span>
+            <span class="px-2.5 py-1 rounded bg-slate-800">Pandas / OpenPyXL</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Контакты -->
+  <section id="contact" class="py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid md:grid-cols-2 gap-12 items-start">
+        <div>
+          <h2 class="text-3xl font-bold text-white mb-4">Обсудим вашу задачу</h2>
+          <p class="text-slate-400 leading-relaxed mb-8">
+            Напишите мне напрямую в Telegram или оставьте заявку в форме справа — отвечу в течение 15–30 минут, подскажу оптимальное решение и назову точный срок и цену.
+          </p>
+          <div class="space-y-4">
+            <div class="bg-slate-900/70 p-5 rounded-2xl border border-slate-800">
+              <div class="text-xs text-slate-400 uppercase tracking-wider mb-1">Быстрая связь в Telegram</div>
+              <!-- ЗАМЕНИ ТВОЙ_USERNAME НА СВОЙ НИК БЕЗ @ -->
+              <a href="https://t.me/Ktpnpsb" target="_blank" class="text-xl font-bold text-indigo-400 hover:text-indigo-300 transition">
+  @Ktpnpsb
+              </a>
+              <div class="text-xs text-slate-500 mt-1">На связи ежедневно с 10:00 до 22:00 по МСК</div>
+            </div>
+            <div class="bg-slate-900/70 p-5 rounded-2xl border border-slate-800 text-sm text-slate-300 space-y-1.5">
+              <div class="font-semibold text-white mb-2">Что указать в сообщении для быстрой оценки:</div>
+              <div>1. Что нужно сделать (Telegram-бот, сайт или парсинг);</div>
+              <div>2. Ключевые функции или пример сайта/бота;</div>
+              <div>3. Желаемые сроки запуска.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-slate-900/80 p-7 sm:p-8 rounded-2xl border border-slate-800">
+          <h3 class="text-xl font-bold text-white mb-6">Оставить заявку</h3>
+          <form id="leadForm" class="space-y-4">
+            <div>
+              <label class="block text-sm font-medium text-slate-300 mb-1.5">Ваше имя</label>
+              <input type="text" id="clientName" required placeholder="Например, Иван" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-indigo-500" />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-slate-300 mb-1.5">Ваш Telegram (@username или телефон)</label>
+              <input type="text" id="clientContact" required placeholder="@username" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-indigo-500" />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-slate-300 mb-1.5">Тип задачи</label>
+              <select id="projectType" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-indigo-500">
+                <option value="Telegram-бот">Telegram-бот под ключ</option>
+                <option value="Сайт / Лендинг">Сайт-визитка или лендинг</option>
+                <option value="Парсинг данных">Парсинг сайта в Excel</option>
+                <option value="Доработка">Доработка существующего проекта</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-slate-300 mb-1.5">Кратко о задаче</label>
+              <textarea id="projectDesc" rows="3" required placeholder="Опишите, что нужно реализовать..." class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-indigo-500"></textarea>
+            </div>
+            <button type="submit" class="w-full bg-indigo-600 hover:bg-indigo-500 text-white font-semibold py-3.5 rounded-xl transition shadow-lg shadow-indigo-600/20">
+              Перейти в Telegram с готовым текстом
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-slate-800/80 py-8 text-center text-sm text-slate-500">
+    © 2026 Артур. Разработка Telegram-ботов, сайтов и парсеров на Python.
+  </footer>
+
+  <script>
+    // ЗАМЕНИ ТВОЙ_USERNAME НА СВОЙ НИК БЕЗ @
+    const MY_TG_USERNAME = "Ktpnpsb";
+
+    document.getElementById("leadForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const name = document.getElementById("clientName").value.trim();
+      const contact = document.getElementById("clientContact").value.trim();
+      const type = document.getElementById("projectType").value;
+      const desc = document.getElementById("projectDesc").value.trim();
+
+      const text = `Привет, Артур! Меня зовут ${name} (${contact}).\nЗадача: ${type}\nОписание: ${desc}`;
+     const url = "https://t.me/" + MY_TG_USERNAME + "?text=" + encodeURIComponent(text);
+      window.open(url, "_blank");
+    });
+  </script>
+</body>
+</html>
